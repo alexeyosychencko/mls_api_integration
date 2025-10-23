@@ -1,0 +1,2807 @@
+{
+  "success": true,
+  "requestId": "batch-req-20251023-091339",
+  "totalRecords": 50,
+  "data": [
+    {
+      "address": {
+        "street": "991 Sunset Boulevard, Hallandale Beach, FL 33185",
+        "city": "Hallandale Beach",
+        "state": "FL",
+        "zip": "33185"
+      },
+      "parcelNumber": "89-4750-122-0792",
+      "owner": {
+        "fullName": "Michael Davis",
+        "firstName": "Michael",
+        "lastName": "Davis",
+        "coOwnerName": null,
+        "mailingAddress": "991 Sunset Boulevard, Hallandale Beach, FL 33185",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 1998267,
+        "lengthOfOwnership": "8 years",
+        "lastSaleDate": "2017-10-25",
+        "lastSalePrice": 564954
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 464869,
+        "currentLTV": 69.91,
+        "estimatedEquityPercentage": 30.09,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 665000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 9975,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1993,
+        "livingArea": 2704,
+        "bedrooms": 5,
+        "bathrooms": 4
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00001",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "627 Bay Shore Drive, Coral Gables, FL 33035",
+        "city": "Coral Gables",
+        "state": "FL",
+        "zip": "33035"
+      },
+      "parcelNumber": "21-3735-159-0658",
+      "owner": {
+        "fullName": "Michael Hernandez",
+        "firstName": "Michael",
+        "lastName": "Hernandez",
+        "coOwnerName": null,
+        "mailingAddress": "204 Main St, Atlanta, IL 57204",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Vacation Home"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 12,
+        "totalEstimatedValueAllProperties": 16892516,
+        "lengthOfOwnership": "18 years",
+        "lastSaleDate": "2007-10-28",
+        "lastSalePrice": 886987
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 1042930,
+        "currentLTV": 67.2,
+        "estimatedEquityPercentage": 32.8,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1552000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 23280,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "No Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2000,
+        "livingArea": 2550,
+        "bedrooms": 6,
+        "bathrooms": 4
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00002",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "142 Hibiscus Street, Davie, FL 33141",
+        "city": "Davie",
+        "state": "FL",
+        "zip": "33141"
+      },
+      "parcelNumber": "20-4213-156-0740",
+      "owner": {
+        "fullName": "Jessica Lee",
+        "firstName": "Jessica",
+        "lastName": "Lee",
+        "coOwnerName": null,
+        "mailingAddress": "4355 Main St, New York, CA 59885",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Vacation Home"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 3440520,
+        "lengthOfOwnership": "20 years",
+        "lastSaleDate": "2005-10-28",
+        "lastSalePrice": 566928
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 612940,
+        "currentLTV": 60.99,
+        "estimatedEquityPercentage": 39.01,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1005000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 15075,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "3 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2009,
+        "livingArea": 1377,
+        "bedrooms": 2,
+        "bathrooms": 1
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "recordId": "BD-00003",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "367 Hibiscus Street, Coral Gables, FL 33258",
+        "city": "Coral Gables",
+        "state": "FL",
+        "zip": "33258"
+      },
+      "parcelNumber": "80-8371-101-0568",
+      "owner": {
+        "fullName": "Karen Jackson",
+        "firstName": "Karen",
+        "lastName": "Jackson",
+        "coOwnerName": null,
+        "mailingAddress": "367 Hibiscus Street, Coral Gables, FL 33258",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 691087,
+        "lengthOfOwnership": "9 years",
+        "lastSaleDate": "2016-10-25",
+        "lastSalePrice": 571136
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 493121,
+        "currentLTV": 67.09,
+        "estimatedEquityPercentage": 32.91,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 735000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 11025,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "No Garage",
+        "lotSizeSquareFeet": 22792,
+        "yearBuilt": 1983,
+        "livingArea": 3603,
+        "bedrooms": 5,
+        "bathrooms": 4
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "recordId": "BD-00004",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "489 Palm Avenue, Miramar, FL 33306",
+        "city": "Miramar",
+        "state": "FL",
+        "zip": "33306"
+      },
+      "parcelNumber": "73-3511-124-0155",
+      "owner": {
+        "fullName": "Daniel Hernandez",
+        "firstName": "Daniel",
+        "lastName": "Hernandez",
+        "coOwnerName": "Daniel Hernandez",
+        "mailingAddress": "489 Palm Avenue, Miramar, FL 33306",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 2,
+        "totalEstimatedValueAllProperties": 3440406,
+        "lengthOfOwnership": "14 years",
+        "lastSaleDate": "2011-10-27",
+        "lastSalePrice": 1292686
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 556738,
+        "currentLTV": 34.49,
+        "estimatedEquityPercentage": 65.51,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1614000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 24210,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "3 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1990,
+        "livingArea": 4772,
+        "bedrooms": 4,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00005",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "601 Hibiscus Street, Miramar, FL 33487",
+        "city": "Miramar",
+        "state": "FL",
+        "zip": "33487"
+      },
+      "parcelNumber": "47-6468-177-0419",
+      "owner": {
+        "fullName": "Richard Garcia",
+        "firstName": "Richard",
+        "lastName": "Garcia",
+        "coOwnerName": null,
+        "mailingAddress": "8043 Main St, Los Angeles, NY 50182",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Out of State"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 6,
+        "totalEstimatedValueAllProperties": 1684928,
+        "lengthOfOwnership": "12 years",
+        "lastSaleDate": "2013-10-26",
+        "lastSalePrice": 203947
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 179016,
+        "currentLTV": 74.9,
+        "estimatedEquityPercentage": 25.1,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 239000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 3585,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": 9113,
+        "yearBuilt": 1985,
+        "livingArea": 4935,
+        "bedrooms": 4,
+        "bathrooms": 4
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00006",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "528 Sunset Boulevard, Boca Raton, FL 33267",
+        "city": "Boca Raton",
+        "state": "FL",
+        "zip": "33267"
+      },
+      "parcelNumber": "73-7176-180-0660",
+      "owner": {
+        "fullName": "Patricia Hernandez",
+        "firstName": "Patricia",
+        "lastName": "Hernandez",
+        "coOwnerName": "Sarah Hernandez",
+        "mailingAddress": "528 Sunset Boulevard, Boca Raton, FL 33267",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 1329413,
+        "lengthOfOwnership": "7 years",
+        "lastSaleDate": "2018-10-25",
+        "lastSalePrice": 1336331
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 1003482,
+        "currentLTV": 62.64,
+        "estimatedEquityPercentage": 37.36,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1602000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 24030,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1979,
+        "livingArea": 6272,
+        "bedrooms": 4,
+        "bathrooms": 4
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00007",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "320 Lake View Drive, Miramar, FL 33095",
+        "city": "Miramar",
+        "state": "FL",
+        "zip": "33095"
+      },
+      "parcelNumber": "51-8255-163-0660",
+      "owner": {
+        "fullName": "Barbara Wilson",
+        "firstName": "Barbara",
+        "lastName": "Wilson",
+        "coOwnerName": null,
+        "mailingAddress": "320 Lake View Drive, Miramar, FL 33095",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 507657,
+        "lengthOfOwnership": "10 years",
+        "lastSaleDate": "2015-10-26",
+        "lastSalePrice": 442965
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 0,
+        "currentLTV": 0,
+        "estimatedEquityPercentage": 100,
+        "freeAndClear": true,
+        "preForeclosure": true
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 554000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 8310,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2006,
+        "livingArea": 4112,
+        "bedrooms": 6,
+        "bathrooms": 3
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": true,
+        "preForeclosure": true
+      },
+      "recordId": "BD-00008",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "310 Golf Course Lane, Miramar, FL 33032",
+        "city": "Miramar",
+        "state": "FL",
+        "zip": "33032"
+      },
+      "parcelNumber": "33-4111-185-0619",
+      "owner": {
+        "fullName": "Mary Wilson",
+        "firstName": "Mary",
+        "lastName": "Wilson",
+        "coOwnerName": null,
+        "mailingAddress": "310 Golf Course Lane, Miramar, FL 33032",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 543659,
+        "lengthOfOwnership": "14 years",
+        "lastSaleDate": "2011-10-27",
+        "lastSalePrice": 354168
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 0,
+        "currentLTV": 0,
+        "estimatedEquityPercentage": 100,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 553000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 8295,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": 24825,
+        "yearBuilt": 1996,
+        "livingArea": 2888,
+        "bedrooms": 6,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00009",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "331 Park Place, Hallandale Beach, FL 33148",
+        "city": "Hallandale Beach",
+        "state": "FL",
+        "zip": "33148"
+      },
+      "parcelNumber": "46-3716-179-0864",
+      "owner": {
+        "fullName": "Barbara Davis",
+        "firstName": "Barbara",
+        "lastName": "Davis",
+        "coOwnerName": null,
+        "mailingAddress": "331 Park Place, Hallandale Beach, FL 33148",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 1082991,
+        "lengthOfOwnership": "18 years",
+        "lastSaleDate": "2007-10-28",
+        "lastSalePrice": 940264
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 672553,
+        "currentLTV": 59.62,
+        "estimatedEquityPercentage": 40.38,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1128000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 16920,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "3 Car Garage",
+        "lotSizeSquareFeet": 11572,
+        "yearBuilt": 2000,
+        "livingArea": 6293,
+        "bedrooms": 2,
+        "bathrooms": 3
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00010",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "593 Hibiscus Street, Hollywood, FL 33227",
+        "city": "Hollywood",
+        "state": "FL",
+        "zip": "33227"
+      },
+      "parcelNumber": "22-3838-130-0572",
+      "owner": {
+        "fullName": "Nancy Johnson",
+        "firstName": "Nancy",
+        "lastName": "Johnson",
+        "coOwnerName": "John Johnson",
+        "mailingAddress": "9672 Main St, New York, GA 62346",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Vacation Home"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 12,
+        "totalEstimatedValueAllProperties": 6674393,
+        "lengthOfOwnership": "3 years",
+        "lastSaleDate": "2022-10-24",
+        "lastSalePrice": 406691
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 287674,
+        "currentLTV": 53.17,
+        "estimatedEquityPercentage": 46.83,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 541000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 8115,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1982,
+        "livingArea": 4542,
+        "bedrooms": 3,
+        "bathrooms": 2
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00011",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "750 Hibiscus Street, Hallandale Beach, FL 33201",
+        "city": "Hallandale Beach",
+        "state": "FL",
+        "zip": "33201"
+      },
+      "parcelNumber": "24-7095-175-0481",
+      "owner": {
+        "fullName": "Elizabeth Wilson",
+        "firstName": "Elizabeth",
+        "lastName": "Wilson",
+        "coOwnerName": "Nancy Wilson",
+        "mailingAddress": "7807 Main St, New York, TX 16618",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Investment Property"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 6,
+        "totalEstimatedValueAllProperties": 2600833,
+        "lengthOfOwnership": "19 years",
+        "lastSaleDate": "2006-10-28",
+        "lastSalePrice": 343174
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 308547,
+        "currentLTV": 68.41,
+        "estimatedEquityPercentage": 31.59,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 451000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 6765,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "No Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2013,
+        "livingArea": 3817,
+        "bedrooms": 6,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00012",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "793 Lake View Drive, Plantation, FL 33306",
+        "city": "Plantation",
+        "state": "FL",
+        "zip": "33306"
+      },
+      "parcelNumber": "64-4046-171-0197",
+      "owner": {
+        "fullName": "Elizabeth Lopez",
+        "firstName": "Elizabeth",
+        "lastName": "Lopez",
+        "coOwnerName": null,
+        "mailingAddress": "793 Lake View Drive, Plantation, FL 33306",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 4399306,
+        "lengthOfOwnership": "14 years",
+        "lastSaleDate": "2011-10-27",
+        "lastSalePrice": 912934
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 1092088,
+        "currentLTV": 63.46,
+        "estimatedEquityPercentage": 36.54,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1721000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 25815,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1977,
+        "livingArea": 6292,
+        "bedrooms": 5,
+        "bathrooms": 4
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00013",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "291 Atlantic Boulevard, Pembroke Pines, FL 33386",
+        "city": "Pembroke Pines",
+        "state": "FL",
+        "zip": "33386"
+      },
+      "parcelNumber": "47-1941-162-0780",
+      "owner": {
+        "fullName": "Christopher Lopez",
+        "firstName": "Christopher",
+        "lastName": "Lopez",
+        "coOwnerName": null,
+        "mailingAddress": "4156 Main St, New York, IL 75501",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Investment Property"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 7,
+        "totalEstimatedValueAllProperties": 11980668,
+        "lengthOfOwnership": "15 years",
+        "lastSaleDate": "2010-10-27",
+        "lastSalePrice": 1315353
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 965690,
+        "currentLTV": 48.77,
+        "estimatedEquityPercentage": 51.23,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1980000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 29700,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1993,
+        "livingArea": 3196,
+        "bedrooms": 4,
+        "bathrooms": 5
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00014",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "519 Palm Avenue, Fort Lauderdale, FL 33425",
+        "city": "Fort Lauderdale",
+        "state": "FL",
+        "zip": "33425"
+      },
+      "parcelNumber": "15-5916-196-0316",
+      "owner": {
+        "fullName": "Robert Jackson",
+        "firstName": "Robert",
+        "lastName": "Jackson",
+        "coOwnerName": "Christopher Jackson",
+        "mailingAddress": "519 Palm Avenue, Fort Lauderdale, FL 33425",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 1042289,
+        "lengthOfOwnership": "14 years",
+        "lastSaleDate": "2011-10-27",
+        "lastSalePrice": 810390
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 0,
+        "currentLTV": 0,
+        "estimatedEquityPercentage": 100,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 920000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 13800,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2001,
+        "livingArea": 2190,
+        "bedrooms": 6,
+        "bathrooms": 6
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00015",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "942 Bay Shore Drive, Delray Beach, FL 33147",
+        "city": "Delray Beach",
+        "state": "FL",
+        "zip": "33147"
+      },
+      "parcelNumber": "83-9909-107-0705",
+      "owner": {
+        "fullName": "William Wilson",
+        "firstName": "William",
+        "lastName": "Wilson",
+        "coOwnerName": "Nancy Wilson",
+        "mailingAddress": "942 Bay Shore Drive, Delray Beach, FL 33147",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 2,
+        "totalEstimatedValueAllProperties": 947694,
+        "lengthOfOwnership": "20 years",
+        "lastSaleDate": "2005-10-28",
+        "lastSalePrice": 354165
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 255181,
+        "currentLTV": 55.59,
+        "estimatedEquityPercentage": 44.41,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 459000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 6885,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2003,
+        "livingArea": 4450,
+        "bedrooms": 5,
+        "bathrooms": 1
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00016",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "135 Marina Way, Aventura, FL 33041",
+        "city": "Aventura",
+        "state": "FL",
+        "zip": "33041"
+      },
+      "parcelNumber": "66-2730-103-0408",
+      "owner": {
+        "fullName": "David Hernandez",
+        "firstName": "David",
+        "lastName": "Hernandez",
+        "coOwnerName": "Lisa Hernandez",
+        "mailingAddress": "135 Marina Way, Aventura, FL 33041",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 2,
+        "totalEstimatedValueAllProperties": 3336424,
+        "lengthOfOwnership": "9 years",
+        "lastSaleDate": "2016-10-25",
+        "lastSalePrice": 1260748
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 968059,
+        "currentLTV": 68.61,
+        "estimatedEquityPercentage": 31.39,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1411000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 21165,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "No Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2015,
+        "livingArea": 6390,
+        "bedrooms": 6,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00017",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "510 Park Place, Plantation, FL 33008",
+        "city": "Plantation",
+        "state": "FL",
+        "zip": "33008"
+      },
+      "parcelNumber": "37-7884-176-0112",
+      "owner": {
+        "fullName": "Richard Johnson",
+        "firstName": "Richard",
+        "lastName": "Johnson",
+        "coOwnerName": "Elizabeth Johnson",
+        "mailingAddress": "510 Park Place, Plantation, FL 33008",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 4386771,
+        "lengthOfOwnership": "3 years",
+        "lastSaleDate": "2022-10-24",
+        "lastSalePrice": 1440333
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 1220327,
+        "currentLTV": 71.24,
+        "estimatedEquityPercentage": 28.76,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1713000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 25695,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1991,
+        "livingArea": 2673,
+        "bedrooms": 5,
+        "bathrooms": 6
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00018",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "484 Golf Course Lane, Coral Gables, FL 33198",
+        "city": "Coral Gables",
+        "state": "FL",
+        "zip": "33198"
+      },
+      "parcelNumber": "54-5179-169-0232",
+      "owner": {
+        "fullName": "Patricia Miller",
+        "firstName": "Patricia",
+        "lastName": "Miller",
+        "coOwnerName": "Jennifer Miller",
+        "mailingAddress": "1896 Main St, Houston, NY 92957",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Investment Property"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 6,
+        "totalEstimatedValueAllProperties": 9140861,
+        "lengthOfOwnership": "18 years",
+        "lastSaleDate": "2007-10-28",
+        "lastSalePrice": 1430762
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 1128473,
+        "currentLTV": 67.37,
+        "estimatedEquityPercentage": 32.63,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1675000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 25125,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "2 Car Garage",
+        "lotSizeSquareFeet": 3314,
+        "yearBuilt": 1978,
+        "livingArea": 6332,
+        "bedrooms": 3,
+        "bathrooms": 1
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00019",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "610 Golf Course Lane, Deerfield Beach, FL 33381",
+        "city": "Deerfield Beach",
+        "state": "FL",
+        "zip": "33381"
+      },
+      "parcelNumber": "96-6002-188-0240",
+      "owner": {
+        "fullName": "David Thomas",
+        "firstName": "David",
+        "lastName": "Thomas",
+        "coOwnerName": null,
+        "mailingAddress": "610 Golf Course Lane, Deerfield Beach, FL 33381",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 2,
+        "totalEstimatedValueAllProperties": 638887,
+        "lengthOfOwnership": "15 years",
+        "lastSaleDate": "2010-10-27",
+        "lastSalePrice": 226634
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 0,
+        "currentLTV": 0,
+        "estimatedEquityPercentage": 100,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 347000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 5205,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "2 Car Garage",
+        "lotSizeSquareFeet": 20630,
+        "yearBuilt": 1997,
+        "livingArea": 5726,
+        "bedrooms": 3,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00020",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "268 Bay Shore Drive, Plantation, FL 33179",
+        "city": "Plantation",
+        "state": "FL",
+        "zip": "33179"
+      },
+      "parcelNumber": "97-3369-185-0390",
+      "owner": {
+        "fullName": "Elizabeth Anderson",
+        "firstName": "Elizabeth",
+        "lastName": "Anderson",
+        "coOwnerName": null,
+        "mailingAddress": "5612 Main St, Chicago, NY 69565",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Investment Property"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 9,
+        "totalEstimatedValueAllProperties": 2565450,
+        "lengthOfOwnership": "3 years",
+        "lastSaleDate": "2022-10-24",
+        "lastSalePrice": 173618
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 133820,
+        "currentLTV": 53.74,
+        "estimatedEquityPercentage": 46.26,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 249000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 3735,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "2 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1981,
+        "livingArea": 3301,
+        "bedrooms": 3,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00021",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "159 Sunset Boulevard, Fort Lauderdale, FL 33330",
+        "city": "Fort Lauderdale",
+        "state": "FL",
+        "zip": "33330"
+      },
+      "parcelNumber": "51-2366-120-0159",
+      "owner": {
+        "fullName": "Patricia Smith",
+        "firstName": "Patricia",
+        "lastName": "Smith",
+        "coOwnerName": "Christopher Smith",
+        "mailingAddress": "159 Sunset Boulevard, Fort Lauderdale, FL 33330",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 1009624,
+        "lengthOfOwnership": "23 years",
+        "lastSaleDate": "2002-10-29",
+        "lastSalePrice": 703715
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 522906,
+        "currentLTV": 55.75,
+        "estimatedEquityPercentage": 44.25,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 938000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 14070,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1995,
+        "livingArea": 2368,
+        "bedrooms": 2,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00022",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "679 Palm Avenue, West Palm Beach, FL 33240",
+        "city": "West Palm Beach",
+        "state": "FL",
+        "zip": "33240"
+      },
+      "parcelNumber": "21-9909-176-0415",
+      "owner": {
+        "fullName": "Sarah Miller",
+        "firstName": "Sarah",
+        "lastName": "Miller",
+        "coOwnerName": "William Miller",
+        "mailingAddress": "2322 Main St, Houston, TX 93020",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Out of State"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 7,
+        "totalEstimatedValueAllProperties": 3060729,
+        "lengthOfOwnership": "14 years",
+        "lastSaleDate": "2011-10-27",
+        "lastSalePrice": 332897
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 159899,
+        "currentLTV": 38.25,
+        "estimatedEquityPercentage": 61.75,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 418000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 6270,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "3 Car Garage",
+        "lotSizeSquareFeet": 12021,
+        "yearBuilt": 1982,
+        "livingArea": 4143,
+        "bedrooms": 3,
+        "bathrooms": 4
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00023",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "245 Marina Way, Deerfield Beach, FL 33292",
+        "city": "Deerfield Beach",
+        "state": "FL",
+        "zip": "33292"
+      },
+      "parcelNumber": "36-8004-116-0838",
+      "owner": {
+        "fullName": "Charles Anderson",
+        "firstName": "Charles",
+        "lastName": "Anderson",
+        "coOwnerName": null,
+        "mailingAddress": "245 Marina Way, Deerfield Beach, FL 33292",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 1274919,
+        "lengthOfOwnership": "3 years",
+        "lastSaleDate": "2022-10-24",
+        "lastSalePrice": 266512
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 200657,
+        "currentLTV": 53.65,
+        "estimatedEquityPercentage": 46.35,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 374000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 5610,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1991,
+        "livingArea": 4485,
+        "bedrooms": 6,
+        "bathrooms": 5
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00024",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "627 Bay Shore Drive, West Palm Beach, FL 33056",
+        "city": "West Palm Beach",
+        "state": "FL",
+        "zip": "33056"
+      },
+      "parcelNumber": "79-3988-166-0865",
+      "owner": {
+        "fullName": "Mary Williams",
+        "firstName": "Mary",
+        "lastName": "Williams",
+        "coOwnerName": null,
+        "mailingAddress": "627 Bay Shore Drive, West Palm Beach, FL 33056",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 1177398,
+        "lengthOfOwnership": "16 years",
+        "lastSaleDate": "2009-10-27",
+        "lastSalePrice": 822695
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 583473,
+        "currentLTV": 44.3,
+        "estimatedEquityPercentage": 55.7,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1317000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 19755,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "2 Car Garage",
+        "lotSizeSquareFeet": 7038,
+        "yearBuilt": 1994,
+        "livingArea": 3851,
+        "bedrooms": 3,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00025",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "360 Lake View Drive, Jupiter, FL 33291",
+        "city": "Jupiter",
+        "state": "FL",
+        "zip": "33291"
+      },
+      "parcelNumber": "32-5926-165-0556",
+      "owner": {
+        "fullName": "Jessica Martin",
+        "firstName": "Jessica",
+        "lastName": "Martin",
+        "coOwnerName": null,
+        "mailingAddress": "8334 Main St, Los Angeles, GA 86806",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Investment Property"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 1830174,
+        "lengthOfOwnership": "3 years",
+        "lastSaleDate": "2022-10-24",
+        "lastSalePrice": 814801
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 954295,
+        "currentLTV": 61.57,
+        "estimatedEquityPercentage": 38.43,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1550000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 23250,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "3 Car Garage",
+        "lotSizeSquareFeet": 17702,
+        "yearBuilt": 2001,
+        "livingArea": 6441,
+        "bedrooms": 5,
+        "bathrooms": 4
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00026",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "449 Atlantic Boulevard, Boca Raton, FL 33125",
+        "city": "Boca Raton",
+        "state": "FL",
+        "zip": "33125"
+      },
+      "parcelNumber": "37-4384-171-0555",
+      "owner": {
+        "fullName": "Mary Gonzalez",
+        "firstName": "Mary",
+        "lastName": "Gonzalez",
+        "coOwnerName": null,
+        "mailingAddress": "449 Atlantic Boulevard, Boca Raton, FL 33125",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 2724670,
+        "lengthOfOwnership": "18 years",
+        "lastSaleDate": "2007-10-28",
+        "lastSalePrice": 683874
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 435876,
+        "currentLTV": 43.76,
+        "estimatedEquityPercentage": 56.24,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 996000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 14940,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "3 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2008,
+        "livingArea": 2981,
+        "bedrooms": 3,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": true,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00027",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "128 Marina Way, Boca Raton, FL 33458",
+        "city": "Boca Raton",
+        "state": "FL",
+        "zip": "33458"
+      },
+      "parcelNumber": "98-2355-124-0637",
+      "owner": {
+        "fullName": "Mary Lopez",
+        "firstName": "Mary",
+        "lastName": "Lopez",
+        "coOwnerName": null,
+        "mailingAddress": "128 Marina Way, Boca Raton, FL 33458",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 2051560,
+        "lengthOfOwnership": "12 years",
+        "lastSaleDate": "2013-10-26",
+        "lastSalePrice": 1002982
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 0,
+        "currentLTV": 0,
+        "estimatedEquityPercentage": 100,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1912000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 28680,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1976,
+        "livingArea": 4859,
+        "bedrooms": 5,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00028",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "547 Golf Course Lane, Hallandale Beach, FL 33437",
+        "city": "Hallandale Beach",
+        "state": "FL",
+        "zip": "33437"
+      },
+      "parcelNumber": "59-1595-173-0153",
+      "owner": {
+        "fullName": "Richard Smith",
+        "firstName": "Richard",
+        "lastName": "Smith",
+        "coOwnerName": null,
+        "mailingAddress": "164 Main St, Los Angeles, IL 90211",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Investment Property"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 2,
+        "totalEstimatedValueAllProperties": 3076388,
+        "lengthOfOwnership": "12 years",
+        "lastSaleDate": "2013-10-26",
+        "lastSalePrice": 1080892
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 1194822,
+        "currentLTV": 72.19,
+        "estimatedEquityPercentage": 27.81,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1655000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 24825,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "2 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1978,
+        "livingArea": 1903,
+        "bedrooms": 4,
+        "bathrooms": 1
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00029",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "118 Lake View Drive, Lauderdale-by-the-Sea, FL 33163",
+        "city": "Lauderdale-by-the-Sea",
+        "state": "FL",
+        "zip": "33163"
+      },
+      "parcelNumber": "15-1561-130-0522",
+      "owner": {
+        "fullName": "Thomas Taylor",
+        "firstName": "Thomas",
+        "lastName": "Taylor",
+        "coOwnerName": null,
+        "mailingAddress": "6794 Main St, Atlanta, NY 98037",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Out of State"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 5,
+        "totalEstimatedValueAllProperties": 5109244,
+        "lengthOfOwnership": "14 years",
+        "lastSaleDate": "2011-10-27",
+        "lastSalePrice": 814596
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 578264,
+        "currentLTV": 56.09,
+        "estimatedEquityPercentage": 43.91,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1031000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 15465,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1975,
+        "livingArea": 5062,
+        "bedrooms": 2,
+        "bathrooms": 1
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00030",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "970 Atlantic Boulevard, Miramar, FL 33363",
+        "city": "Miramar",
+        "state": "FL",
+        "zip": "33363"
+      },
+      "parcelNumber": "57-8649-107-0101",
+      "owner": {
+        "fullName": "Robert Moore",
+        "firstName": "Robert",
+        "lastName": "Moore",
+        "coOwnerName": "Robert Moore",
+        "mailingAddress": "5629 Main St, Chicago, CA 98669",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Vacation Home"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 3694596,
+        "lengthOfOwnership": "12 years",
+        "lastSaleDate": "2013-10-26",
+        "lastSalePrice": 660562
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 914183,
+        "currentLTV": 74.93,
+        "estimatedEquityPercentage": 25.07,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1220000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 18300,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": 8333,
+        "yearBuilt": 2000,
+        "livingArea": 3858,
+        "bedrooms": 5,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00031",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "918 Lake View Drive, Cooper City, FL 33014",
+        "city": "Cooper City",
+        "state": "FL",
+        "zip": "33014"
+      },
+      "parcelNumber": "66-6607-144-0386",
+      "owner": {
+        "fullName": "Richard Rodriguez",
+        "firstName": "Richard",
+        "lastName": "Rodriguez",
+        "coOwnerName": "William Rodriguez",
+        "mailingAddress": "918 Lake View Drive, Cooper City, FL 33014",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 494911,
+        "lengthOfOwnership": "3 years",
+        "lastSaleDate": "2022-10-24",
+        "lastSalePrice": 244582
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 338834,
+        "currentLTV": 69.43,
+        "estimatedEquityPercentage": 30.57,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 488000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 7320,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "No Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1992,
+        "livingArea": 2543,
+        "bedrooms": 6,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00032",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "357 Marina Way, Aventura, FL 33412",
+        "city": "Aventura",
+        "state": "FL",
+        "zip": "33412"
+      },
+      "parcelNumber": "98-1048-177-0642",
+      "owner": {
+        "fullName": "James Thomas",
+        "firstName": "James",
+        "lastName": "Thomas",
+        "coOwnerName": "Christopher Thomas",
+        "mailingAddress": "357 Marina Way, Aventura, FL 33412",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 2,
+        "totalEstimatedValueAllProperties": 3008166,
+        "lengthOfOwnership": "6 years",
+        "lastSaleDate": "2019-10-25",
+        "lastSalePrice": 1007460
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 899576,
+        "currentLTV": 62.3,
+        "estimatedEquityPercentage": 37.7,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1444000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 21660,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": 9352,
+        "yearBuilt": 1998,
+        "livingArea": 5299,
+        "bedrooms": 5,
+        "bathrooms": 5
+      },
+      "specialFlags": {
+        "inheritedProperty": true,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00033",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "843 Sunset Boulevard, Pembroke Pines, FL 33042",
+        "city": "Pembroke Pines",
+        "state": "FL",
+        "zip": "33042"
+      },
+      "parcelNumber": "24-6165-176-0627",
+      "owner": {
+        "fullName": "Michael Anderson",
+        "firstName": "Michael",
+        "lastName": "Anderson",
+        "coOwnerName": "Karen Anderson",
+        "mailingAddress": "843 Sunset Boulevard, Pembroke Pines, FL 33042",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 202188,
+        "lengthOfOwnership": "19 years",
+        "lastSaleDate": "2006-10-28",
+        "lastSalePrice": 137302
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 88267,
+        "currentLTV": 35.03,
+        "estimatedEquityPercentage": 64.97,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 252000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 3780,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "3 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2020,
+        "livingArea": 2532,
+        "bedrooms": 3,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": true,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00034",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "265 Ocean Drive, Deerfield Beach, FL 33118",
+        "city": "Deerfield Beach",
+        "state": "FL",
+        "zip": "33118"
+      },
+      "parcelNumber": "15-3688-197-0208",
+      "owner": {
+        "fullName": "Richard Jones",
+        "firstName": "Richard",
+        "lastName": "Jones",
+        "coOwnerName": null,
+        "mailingAddress": "265 Ocean Drive, Deerfield Beach, FL 33118",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 2480532,
+        "lengthOfOwnership": "15 years",
+        "lastSaleDate": "2010-10-27",
+        "lastSalePrice": 487495
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 315885,
+        "currentLTV": 39.63,
+        "estimatedEquityPercentage": 60.37,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 797000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 11955,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2007,
+        "livingArea": 3700,
+        "bedrooms": 4,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": true,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00035",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "376 Atlantic Boulevard, Lauderdale-by-the-Sea, FL 33461",
+        "city": "Lauderdale-by-the-Sea",
+        "state": "FL",
+        "zip": "33461"
+      },
+      "parcelNumber": "10-4525-169-0366",
+      "owner": {
+        "fullName": "Nancy Thompson",
+        "firstName": "Nancy",
+        "lastName": "Thompson",
+        "coOwnerName": null,
+        "mailingAddress": "376 Atlantic Boulevard, Lauderdale-by-the-Sea, FL 33461",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 2,
+        "totalEstimatedValueAllProperties": 883975,
+        "lengthOfOwnership": "4 years",
+        "lastSaleDate": "2021-10-24",
+        "lastSalePrice": 384443
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 220424,
+        "currentLTV": 49.98,
+        "estimatedEquityPercentage": 50.02,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 441000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 6615,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2007,
+        "livingArea": 3365,
+        "bedrooms": 2,
+        "bathrooms": 2
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00036",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "749 Palm Avenue, Delray Beach, FL 33112",
+        "city": "Delray Beach",
+        "state": "FL",
+        "zip": "33112"
+      },
+      "parcelNumber": "78-5785-189-0157",
+      "owner": {
+        "fullName": "Joseph Lopez",
+        "firstName": "Joseph",
+        "lastName": "Lopez",
+        "coOwnerName": "Charles Lopez",
+        "mailingAddress": "749 Palm Avenue, Delray Beach, FL 33112",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 1142002,
+        "lengthOfOwnership": "22 years",
+        "lastSaleDate": "2003-10-29",
+        "lastSalePrice": 852028
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 395260,
+        "currentLTV": 31.67,
+        "estimatedEquityPercentage": 68.33,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1248000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 18720,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1989,
+        "livingArea": 3508,
+        "bedrooms": 6,
+        "bathrooms": 5
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00037",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "706 Marina Way, Deerfield Beach, FL 33202",
+        "city": "Deerfield Beach",
+        "state": "FL",
+        "zip": "33202"
+      },
+      "parcelNumber": "85-1968-110-0830",
+      "owner": {
+        "fullName": "Mary Hernandez",
+        "firstName": "Mary",
+        "lastName": "Hernandez",
+        "coOwnerName": "Elizabeth Hernandez",
+        "mailingAddress": "706 Marina Way, Deerfield Beach, FL 33202",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 2417636,
+        "lengthOfOwnership": "21 years",
+        "lastSaleDate": "2004-10-28",
+        "lastSalePrice": 619611
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 0,
+        "currentLTV": 0,
+        "estimatedEquityPercentage": 100,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 945000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 14175,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1999,
+        "livingArea": 4708,
+        "bedrooms": 5,
+        "bathrooms": 1
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00038",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "955 Golf Course Lane, Coral Gables, FL 33223",
+        "city": "Coral Gables",
+        "state": "FL",
+        "zip": "33223"
+      },
+      "parcelNumber": "95-4688-104-0527",
+      "owner": {
+        "fullName": "David Johnson",
+        "firstName": "David",
+        "lastName": "Johnson",
+        "coOwnerName": null,
+        "mailingAddress": "955 Golf Course Lane, Coral Gables, FL 33223",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 2614069,
+        "lengthOfOwnership": "5 years",
+        "lastSaleDate": "2020-10-24",
+        "lastSalePrice": 606720
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 655189,
+        "currentLTV": 61.06,
+        "estimatedEquityPercentage": 38.94,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1073000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 16095,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "3 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1987,
+        "livingArea": 1036,
+        "bedrooms": 6,
+        "bathrooms": 3
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00039",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "523 Hibiscus Street, Miramar, FL 33082",
+        "city": "Miramar",
+        "state": "FL",
+        "zip": "33082"
+      },
+      "parcelNumber": "85-5612-142-0763",
+      "owner": {
+        "fullName": "Jennifer Lopez",
+        "firstName": "Jennifer",
+        "lastName": "Lopez",
+        "coOwnerName": null,
+        "mailingAddress": "523 Hibiscus Street, Miramar, FL 33082",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 2,
+        "totalEstimatedValueAllProperties": 1252368,
+        "lengthOfOwnership": "15 years",
+        "lastSaleDate": "2010-10-27",
+        "lastSalePrice": 343157
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 0,
+        "currentLTV": 0,
+        "estimatedEquityPercentage": 100,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 579000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 8685,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "2 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2001,
+        "livingArea": 1035,
+        "bedrooms": 4,
+        "bathrooms": 6
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00040",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "693 Sunset Boulevard, Hollywood, FL 33033",
+        "city": "Hollywood",
+        "state": "FL",
+        "zip": "33033"
+      },
+      "parcelNumber": "37-2081-176-0193",
+      "owner": {
+        "fullName": "Linda Moore",
+        "firstName": "Linda",
+        "lastName": "Moore",
+        "coOwnerName": null,
+        "mailingAddress": "693 Sunset Boulevard, Hollywood, FL 33033",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 1359066,
+        "lengthOfOwnership": "6 years",
+        "lastSaleDate": "2019-10-25",
+        "lastSalePrice": 716751
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 369581,
+        "currentLTV": 32.28,
+        "estimatedEquityPercentage": 67.72,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1145000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 17175,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "No Garage",
+        "lotSizeSquareFeet": 16304,
+        "yearBuilt": 1978,
+        "livingArea": 4418,
+        "bedrooms": 2,
+        "bathrooms": 5
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00041",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "364 Ocean Drive, Lauderdale-by-the-Sea, FL 33169",
+        "city": "Lauderdale-by-the-Sea",
+        "state": "FL",
+        "zip": "33169"
+      },
+      "parcelNumber": "54-7729-100-0407",
+      "owner": {
+        "fullName": "Lisa Williams",
+        "firstName": "Lisa",
+        "lastName": "Williams",
+        "coOwnerName": null,
+        "mailingAddress": "364 Ocean Drive, Lauderdale-by-the-Sea, FL 33169",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 2749197,
+        "lengthOfOwnership": "18 years",
+        "lastSaleDate": "2007-10-28",
+        "lastSalePrice": 624971
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 712640,
+        "currentLTV": 72.06,
+        "estimatedEquityPercentage": 27.94,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 989000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 14835,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "3 Car Garage",
+        "lotSizeSquareFeet": 10877,
+        "yearBuilt": 2005,
+        "livingArea": 3526,
+        "bedrooms": 3,
+        "bathrooms": 5
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "recordId": "BD-00042",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "259 Marina Way, Boca Raton, FL 33019",
+        "city": "Boca Raton",
+        "state": "FL",
+        "zip": "33019"
+      },
+      "parcelNumber": "16-1159-157-0493",
+      "owner": {
+        "fullName": "Karen Garcia",
+        "firstName": "Karen",
+        "lastName": "Garcia",
+        "coOwnerName": "David Garcia",
+        "mailingAddress": "6882 Main St, Atlanta, NY 40535",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Vacation Home"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 7,
+        "totalEstimatedValueAllProperties": 2413403,
+        "lengthOfOwnership": "21 years",
+        "lastSaleDate": "2004-10-28",
+        "lastSalePrice": 189604
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 124971,
+        "currentLTV": 39.55,
+        "estimatedEquityPercentage": 60.45,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 316000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 4740,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "Yes",
+        "garageType": "2 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2004,
+        "livingArea": 5535,
+        "bedrooms": 3,
+        "bathrooms": 1
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "recordId": "BD-00043",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "930 Ocean Drive, Miramar, FL 33324",
+        "city": "Miramar",
+        "state": "FL",
+        "zip": "33324"
+      },
+      "parcelNumber": "36-4181-190-0127",
+      "owner": {
+        "fullName": "Nancy Lopez",
+        "firstName": "Nancy",
+        "lastName": "Lopez",
+        "coOwnerName": null,
+        "mailingAddress": "930 Ocean Drive, Miramar, FL 33324",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 2,
+        "totalEstimatedValueAllProperties": 1260176,
+        "lengthOfOwnership": "6 years",
+        "lastSaleDate": "2019-10-25",
+        "lastSalePrice": 424333
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 351724,
+        "currentLTV": 49.4,
+        "estimatedEquityPercentage": 50.6,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 712000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 10680,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "No Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1987,
+        "livingArea": 5382,
+        "bedrooms": 3,
+        "bathrooms": 7
+      },
+      "specialFlags": {
+        "inheritedProperty": true,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00044",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "887 Atlantic Boulevard, Weston, FL 33344",
+        "city": "Weston",
+        "state": "FL",
+        "zip": "33344"
+      },
+      "parcelNumber": "39-8566-171-0428",
+      "owner": {
+        "fullName": "James Wilson",
+        "firstName": "James",
+        "lastName": "Wilson",
+        "coOwnerName": "Jessica Wilson",
+        "mailingAddress": "724 Main St, Los Angeles, CA 93911",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Vacation Home"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 6,
+        "totalEstimatedValueAllProperties": 9388824,
+        "lengthOfOwnership": "10 years",
+        "lastSaleDate": "2015-10-26",
+        "lastSalePrice": 986653
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 585285,
+        "currentLTV": 43.94,
+        "estimatedEquityPercentage": 56.06,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1332000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 19980,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "4 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2000,
+        "livingArea": 4666,
+        "bedrooms": 5,
+        "bathrooms": 3
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "recordId": "BD-00045",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "419 Golf Course Lane, Jupiter, FL 33007",
+        "city": "Jupiter",
+        "state": "FL",
+        "zip": "33007"
+      },
+      "parcelNumber": "39-7521-193-0721",
+      "owner": {
+        "fullName": "William Anderson",
+        "firstName": "William",
+        "lastName": "Anderson",
+        "coOwnerName": "Linda Anderson",
+        "mailingAddress": "419 Golf Course Lane, Jupiter, FL 33007",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 805955,
+        "lengthOfOwnership": "2 years",
+        "lastSaleDate": "2023-10-24",
+        "lastSalePrice": 452523
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 0,
+        "currentLTV": 0,
+        "estimatedEquityPercentage": 100,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 797000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 11955,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2011,
+        "livingArea": 3056,
+        "bedrooms": 6,
+        "bathrooms": 3
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00046",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "712 Sunset Boulevard, Lauderdale-by-the-Sea, FL 33167",
+        "city": "Lauderdale-by-the-Sea",
+        "state": "FL",
+        "zip": "33167"
+      },
+      "parcelNumber": "87-8617-145-0269",
+      "owner": {
+        "fullName": "Patricia Davis",
+        "firstName": "Patricia",
+        "lastName": "Davis",
+        "coOwnerName": null,
+        "mailingAddress": "6341 Main St, Atlanta, NY 66508",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Out of State"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 3,
+        "totalEstimatedValueAllProperties": 2820917,
+        "lengthOfOwnership": "16 years",
+        "lastSaleDate": "2009-10-27",
+        "lastSalePrice": 838534
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 767369,
+        "currentLTV": 77.59,
+        "estimatedEquityPercentage": 22.41,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 989000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 14835,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "1 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2012,
+        "livingArea": 3954,
+        "bedrooms": 4,
+        "bathrooms": 6
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00047",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "974 Bay Shore Drive, Pompano Beach, FL 33171",
+        "city": "Pompano Beach",
+        "state": "FL",
+        "zip": "33171"
+      },
+      "parcelNumber": "19-9323-132-0554",
+      "owner": {
+        "fullName": "Lisa Lopez",
+        "firstName": "Lisa",
+        "lastName": "Lopez",
+        "coOwnerName": null,
+        "mailingAddress": "974 Bay Shore Drive, Pompano Beach, FL 33171",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 1,
+        "totalEstimatedValueAllProperties": 1530955,
+        "lengthOfOwnership": "7 years",
+        "lastSaleDate": "2018-10-25",
+        "lastSalePrice": 1266013
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 0,
+        "currentLTV": 0,
+        "estimatedEquityPercentage": 100,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 1533000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 22995,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "No Garage",
+        "lotSizeSquareFeet": 13100,
+        "yearBuilt": 1980,
+        "livingArea": 5267,
+        "bedrooms": 5,
+        "bathrooms": 2
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": false,
+        "freeAndClear": true,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00048",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "496 Ocean Drive, Deerfield Beach, FL 33050",
+        "city": "Deerfield Beach",
+        "state": "FL",
+        "zip": "33050"
+      },
+      "parcelNumber": "46-5850-145-0511",
+      "owner": {
+        "fullName": "William Jackson",
+        "firstName": "William",
+        "lastName": "Jackson",
+        "coOwnerName": "Susan Jackson",
+        "mailingAddress": "496 Ocean Drive, Deerfield Beach, FL 33050",
+        "occupancyStatus": "Owner Occupied",
+        "absenteeOwner": false,
+        "absenteeOwnerType": null
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 2,
+        "totalEstimatedValueAllProperties": 307442,
+        "lengthOfOwnership": "8 years",
+        "lastSaleDate": "2017-10-25",
+        "lastSalePrice": 160207
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 85346,
+        "currentLTV": 45.4,
+        "estimatedEquityPercentage": 54.6,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 188000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 2820,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "2 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 1995,
+        "livingArea": 2035,
+        "bedrooms": 2,
+        "bathrooms": 4
+      },
+      "specialFlags": {
+        "inheritedProperty": true,
+        "absenteeOwner": false,
+        "freeAndClear": false,
+        "preForeclosure": false
+      },
+      "recordId": "BD-00049",
+      "lastUpdated": "2025-10-23"
+    },
+    {
+      "address": {
+        "street": "165 Golf Course Lane, Lauderdale-by-the-Sea, FL 33255",
+        "city": "Lauderdale-by-the-Sea",
+        "state": "FL",
+        "zip": "33255"
+      },
+      "parcelNumber": "82-3147-131-0434",
+      "owner": {
+        "fullName": "Barbara Thompson",
+        "firstName": "Barbara",
+        "lastName": "Thompson",
+        "coOwnerName": "Charles Thompson",
+        "mailingAddress": "9070 Main St, Los Angeles, CA 17184",
+        "occupancyStatus": "Non-Owner Occupied",
+        "absenteeOwner": true,
+        "absenteeOwnerType": "Vacation Home"
+      },
+      "ownershipDetails": {
+        "numberOfPropertiesOwned": 10,
+        "totalEstimatedValueAllProperties": 3998416,
+        "lengthOfOwnership": "4 years",
+        "lastSaleDate": "2021-10-24",
+        "lastSalePrice": 288364
+      },
+      "financialDetails": {
+        "mostRecentLoanAmount": 269244,
+        "currentLTV": 75.63,
+        "estimatedEquityPercentage": 24.37,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "propertyValuation": {
+        "currentEstimatedMarketValue": 356000,
+        "marketValueYear": "2025-10-23",
+        "annualPropertyTax": 5340,
+        "propertyTaxYear": 2025
+      },
+      "propertyFeatures": {
+        "poolPresence": "No",
+        "garageType": "3 Car Garage",
+        "lotSizeSquareFeet": null,
+        "yearBuilt": 2020,
+        "livingArea": 2010,
+        "bedrooms": 5,
+        "bathrooms": 4
+      },
+      "specialFlags": {
+        "inheritedProperty": false,
+        "absenteeOwner": true,
+        "freeAndClear": false,
+        "preForeclosure": true
+      },
+      "recordId": "BD-00050",
+      "lastUpdated": "2025-10-23"
+    }
+  ]
+}
